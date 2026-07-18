@@ -20,7 +20,7 @@ const sendMessageBtn = document.getElementById("sendMessageBtn");
 const userInput = document.getElementById("userInput");
 const chatMessages = document.getElementById("chatMessages");
 
-const GROQ_MODEL = "llama-3.1-8b-instant";
+const GROQ_MODEL = "llama-3.3-70b-versatile";
 const CHAT_API_ENDPOINT = "https://secret-from-api.vercel.app/api/chat";
 const MAX_CHAT_HISTORY_MESSAGES = 12;
 const CHAT_API_TIMEOUT_MS = 12000;
