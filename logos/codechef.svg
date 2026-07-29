@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">CodeChef</title>
+  <desc id="desc">CodeChef inspired logo</desc>
+  <path d="M18 38c0-7.2 5.5-12.8 12.8-12.8 3 0 5.7 0.9 7.9 2.6" fill="none" stroke="#0f4f91" stroke-width="6" stroke-linecap="round"/>
+  <path d="M31 50.8C23.6 50.8 18 45.2 18 38" fill="none" stroke="#0f4f91" stroke-width="6" stroke-linecap="round"/>
+  <path d="M45 50.4c-6.4 0-11.2-5.3-11.2-12.2S38.6 26 45 26c2.9 0 5.4 0.9 7.4 2.7" fill="none" stroke="#0f4f91" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44.5 38.2h9.8" fill="none" stroke="#0f4f91" stroke-width="6" stroke-linecap="round"/>
+</svg>
