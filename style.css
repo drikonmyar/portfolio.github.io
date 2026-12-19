@@ -1713,6 +1713,13 @@ img {
     line-height: 1;
 }
 
+.skill .skill-logo {
+    width: 1.58rem;
+    height: 1.58rem;
+    object-fit: contain;
+    justify-self: center;
+}
+
 .skill .fa-solid {
     color: #0f4f91;
 }
