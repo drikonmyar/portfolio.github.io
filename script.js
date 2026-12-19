@@ -114,6 +114,10 @@ const PROFILE_KB = {
         "Presentations", "Pencil Sketches"
     ],
     certificationsPrimary: [
+        { name: "SAP Generative AI Developer", provider: "SAP Certified", period: "Sep 2026" },
+        { name: "Identity and Access Administrator Associate", provider: "Microsoft Certified", period: "Nov 2026" },
+        { name: "Gen AI Certification Program", provider: "NASSCOM Certified", period: "Nov 2026" },
+        { name: "Joule Studio Developer", provider: "SAP Certified", period: "Dec 2026" },
         { name: "REST API", provider: "HackerRank", period: "Jan 2025" },
         { name: "Problem Solving", provider: "HackerRank", period: "Oct 2024" },
         { name: "Java", provider: "HackerRank", period: "Sep 2024" },
